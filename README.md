@@ -1,11 +1,5 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
-
----
-
 ## AIM
 
 To study the Zener diode as a voltage regulator and to obtain its line regulation and load regulation characteristics.
